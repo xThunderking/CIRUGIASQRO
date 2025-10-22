@@ -1,4 +1,0 @@
-[[headers]]
-  for = "/*.wgt"
-  [headers.values]
-    Content-Type = "application/widget"
