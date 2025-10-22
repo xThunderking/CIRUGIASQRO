@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://yourdomain/CirugiasQRO" version="1.0.0" viewmodes="maximized">
+    <tizen:application id="VCAF4ESTbI.CirugiasQRO" package="VCAF4ESTbI" required_version="2.3"/>
+    
+    <content src="index.html"/>
+    <name>CirugiasQRO</name>
+    <icon src="icono.jpg"/>
+    
+    <tizen:profile name="tv-samsung"/>
+    
+    <!-- PRIVILEGIOS PARA AUTO-LAUNCH -->
+    <tizen:privilege name="http://developer.samsung.com/privilege/applaunch"/>
+    <tizen:privilege name="http://tizen.org/privilege/appmanager.launch"/>
+    
+    <!-- METADATA ESPECÍFICA PARA AUTO-LAUNCH EN SAMSUNG TV -->
+    <tizen:metadata key="http://samsung.com/tv/metadata/auto.launch" value="enable"/>
+    <tizen:metadata key="http://samsung.com/tv/metadata/app.initial.key" value="enable"/>
+    
+    <!-- CONFIGURACIÓN -->
+    <tizen:setting screen-orientation="landscape" context-menu="enable" background-support="enable" encryption="disable" install-location="auto" hwkey-event="enable"/>
+    
+    <feature name="http://tizen.org/feature/screen.size.normal.1080.1920"/>
+</widget>
